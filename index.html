@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XeeonOS — Linux, simple and immutable</title>
+  <meta name="description" content="XeeonOS is an immutable, simple and fast Linux operating system with the GNOME desktop and A/B updates. Based on Arch Linux.">
+  <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18181b" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="XeeonOS">
+  <meta property="og:description" content="Linux, simple and immutable.">
+  <meta property="og:image" content="assets/xeeonos-icona-256x256.png">
+  <link rel="icon" href="assets/xeeonos-icona.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/xeeonos-icona-32x32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/xeeonos-icona-256x256.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="nav-logo" href="#" aria-label="XeeonOS, back to top">
+      <picture>
+        <source srcset="assets/xeeonos-scritta-chiara.svg" media="(prefers-color-scheme: dark)">
+        <img src="assets/xeeonos-scritta-scura.svg" alt="XeeonOS" height="22">
+      </picture>
+    </a>
+    <nav class="nav-links">
+      <a href="#principles">Principles</a>
+      <a href="#system">The system</a>
+      <a href="#status">Status</a>
+      <a href="https://github.com/ivansollazzo/xeeonos">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <span class="badge">In development · test page</span>
+      <h1 class="visually-hidden">XeeonOS</h1>
+      <picture class="hero-logo">
+        <source srcset="assets/xeeonos-scritta-chiara.svg" media="(prefers-color-scheme: dark)">
+        <img src="assets/xeeonos-scritta-scura.svg" alt="XeeonOS">
+      </picture>
+      <p class="tagline">Linux, simple and immutable.</p>
+      <p class="lead">
+        An operating system that updates in one go, rolls itself back
+        if something goes wrong, and stays as clean as on day one.
+      </p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/ivansollazzo/xeeonos">Follow development</a>
+        <a class="button" href="#system">How it works</a>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <h2>Four principles</h2>
+      <div class="grid four">
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <h3>Immutability</h3>
+          <p>The system is read-only and verified at every boot. Nothing changes it by accident.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>
+          <h3>Simplicity</h3>
+          <p>Few choices, the right ones. One command, <code>xctl</code>, to manage everything.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 14h6l-1 7 8-11h-6z"/></svg>
+          <h3>Speed</h3>
+          <p>Fast boot, generic kernel, zram on. Nothing unnecessary running.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+          <h3>Modularity</h3>
+          <p>A minimal core, plus extensions you add or remove whenever you like.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="system" class="section">
+      <h2>The system</h2>
+      <div class="grid three">
+        <article class="feature">
+          <h3>A/B updates</h3>
+          <p>The new system installs next to the one in use. On reboot you switch to the new version, all at once.</p>
+        </article>
+        <article class="feature">
+          <h3>Automatic rollback</h3>
+          <p>If an update fails to boot, XeeonOS goes back to the previous version on its own.</p>
+        </article>
+        <article class="feature">
+          <h3>GNOME, essential</h3>
+          <p>A clean, focused desktop with just the apps you need, and nothing in the way.</p>
+        </article>
+        <article class="feature">
+          <h3>Extensions</h3>
+          <p>Flatpak, printing, Docker and more as signed modules: <code>xctl extensions</code>.</p>
+        </article>
+        <article class="feature">
+          <h3>Built-in recovery</h3>
+          <p>A Recovery menu at boot to restore, reinstall or reset the system, without a USB stick.</p>
+        </article>
+        <article class="feature">
+          <h3>Encrypted data</h3>
+          <p>Disk always on LUKS2 with Btrfs, Secure Boot with its own key, and verified images.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="status" class="section status">
+      <h2>Project status</h2>
+      <p>
+        XeeonOS is experimental and not yet ready for daily use.
+        There are no downloads yet: development happens in the open on GitHub.
+      </p>
+      <ol class="steps">
+        <li class="done">Base system, A/B updates, recovery</li>
+        <li class="done">GNOME desktop and extensions</li>
+        <li class="current">Testing on real computers</li>
+        <li>First public release</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img class="footer-icon" src="assets/xeeonos-icona.svg" alt="" width="28" height="28">
+    <p>XeeonOS · Based on Arch Linux</p>
+    <p class="fine">
+      XeeonOS is an independent project and is not affiliated with Arch Linux.
+      Linux® is the registered trademark of Linus Torvalds.
+    </p>
+  </footer>
+</body>
+</html>
